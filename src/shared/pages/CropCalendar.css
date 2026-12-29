@@ -1,0 +1,67 @@
+.mp-cal-start {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.mp-cal-start input {
+    padding: 8px 10px;
+    border: 1px solid #dcd8c4;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.mp-calendar-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #dcd8c4;
+}
+
+.mp-calendar-row>span {
+    font-size: 12px;
+    font-weight: 800;
+    color: #c98a1b;
+    min-width: 58px;
+}
+
+.mp-cal-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.mp-cal-main small {
+    color: #5d6b5f;
+}
+
+.mp-cal-badge {
+    font-style: normal;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: #eee;
+}
+
+.mp-cal-badge.completed {
+    background: #e2efd9;
+    color: #2f6b3a;
+}
+
+.mp-cal-badge.active {
+    background: #f8e9c4;
+    color: #7a5200;
+}
+
+.mp-cal-badge.overdue {
+    background: #f9dcd6;
+    color: #9b2c1a;
+}
+
+.mp-calendar-row.active {
+    background: #fbf3dc;
+}

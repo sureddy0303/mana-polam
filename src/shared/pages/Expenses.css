@@ -1,0 +1,328 @@
+/* Mana Polam Expenses & Finance - styles scoped to this page */
+.expenses-page,
+.expenses-page * {
+  box-sizing: border-box;
+}
+
+.expenses-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.expenses-page .workspace-heading,
+.expenses-page .expense-history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.expenses-page .workspace-heading {
+  margin-bottom: 24px;
+}
+
+.expenses-page .workspace-heading h1 {
+  margin: 0 0 7px;
+  color: #064b35;
+  font-size: clamp(22px, 2vw, 27px);
+}
+
+.expenses-page .workspace-heading p,
+.expenses-page .expense-history-heading p {
+  margin: 0;
+  color: #718176;
+  font-size: 13px;
+}
+
+.expenses-page .metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.expenses-page .metric {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 17px;
+  border-radius: 12px;
+  background: #edf6ef;
+}
+
+.expenses-page .metric-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: #dcefe1;
+  color: #087a43;
+}
+
+.expenses-page .metric>div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.expenses-page .metric small {
+  color: #62766a;
+  font-size: 12px;
+}
+
+.expenses-page .metric b {
+  color: #075b37;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+
+.expenses-page .metric>div>span {
+  color: #7b8a80;
+  font-size: 11px;
+}
+
+.expenses-page .metric-symbol {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.expenses-page .positive-value {
+  color: #087a43 !important;
+}
+
+.expenses-page .negative-value {
+  color: #bd4439 !important;
+}
+
+.expenses-page .expense-history-heading {
+  margin-bottom: 18px;
+}
+
+.expenses-page .expense-history-heading h2 {
+  margin: 0 0 6px;
+  color: #104b35;
+  font-size: 19px;
+}
+
+.expenses-page .expense-record-count {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #edf6ef;
+  color: #176a3d;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.expenses-page .expense-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(160px, 210px) minmax(140px, 170px);
+  gap: 11px;
+  margin-bottom: 16px;
+}
+
+.expenses-page .expense-search,
+.expenses-page .expense-select {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  min-height: 43px;
+  padding: 0 12px;
+  border: 1px solid #dce8de;
+  border-radius: 9px;
+  background: #fff;
+  color: #63806d;
+}
+
+.expenses-page .expense-search input,
+.expenses-page .expense-select select {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #244a35;
+  font: inherit;
+  font-size: 13px;
+}
+
+.expenses-page .expense-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e1eae2;
+  border-radius: 10px;
+}
+
+.expenses-page .expense-table {
+  width: 100%;
+  min-width: 790px;
+  border-collapse: collapse;
+  background: #fff;
+  text-align: left;
+}
+
+.expenses-page .expense-table thead th {
+  padding: 15px 16px;
+  border-bottom: 1px solid #dce8dd;
+  background: #f0f7f1;
+  color: #174b35;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.expenses-page .expense-table tbody td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #edf1ed;
+  color: #43584a;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.expenses-page .expense-table tbody tr:hover {
+  background: #f8fbf8;
+}
+
+.expenses-page .expense-name-cell {
+  color: #174b35 !important;
+  font-weight: 650;
+}
+
+.expenses-page .expense-date-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #65796b;
+  white-space: nowrap;
+}
+
+.expenses-page .expense-category-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e9f5ec;
+  color: #176a3d;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.expenses-page .expense-notes-cell {
+  max-width: 230px;
+  overflow-wrap: anywhere;
+  color: #718176 !important;
+}
+
+.expenses-page .expense-amount-cell {
+  text-align: right !important;
+  white-space: nowrap;
+  color: #087a43 !important;
+  font-weight: 700;
+}
+
+.expenses-page .expense-action-cell {
+  width: 76px;
+  text-align: center !important;
+}
+
+.expenses-page .expense-delete-button {
+  display: inline-grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border: 0;
+  border-radius: 9px;
+  background: #fff0ee;
+  color: #c74338;
+  cursor: pointer;
+}
+
+.expenses-page .expense-delete-button:hover {
+  background: #ffe1dd;
+}
+
+.expenses-page .expense-table tfoot td {
+  padding: 15px 16px;
+  border-top: 1px solid #dce8dd;
+  background: #f6faf6;
+  color: #174b35;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.expenses-page .expense-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 38px 16px;
+  color: #718176;
+  text-align: center;
+}
+
+.expenses-page .expense-empty-state h3 {
+  margin: 0;
+  color: #174b35;
+  font-size: 16px;
+}
+
+.expenses-page .expense-empty-state p {
+  margin: 0 0 7px;
+  font-size: 13px;
+}
+
+.expenses-page .expense-table-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 13px;
+  color: #7a897f;
+  font-size: 11px;
+}
+
+@media(max-width:850px) {
+  .expenses-page .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .expenses-page .expense-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .expenses-page .expense-search {
+    grid-column: 1/-1;
+  }
+}
+
+@media(max-width:600px) {
+  .expenses-page .workspace-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .expenses-page .workspace-heading>button {
+    width: 100%;
+  }
+
+  .expenses-page .metric-grid,
+  .expenses-page .expense-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .expenses-page .expense-search {
+    grid-column: auto;
+  }
+
+  .expenses-page .expense-history-heading {
+    align-items: flex-start;
+  }
+
+  .expenses-page .expense-table-footer {
+    flex-direction: column;
+  }
+}

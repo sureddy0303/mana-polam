@@ -1,0 +1,20 @@
+/* Farming theme: readable text, bold coloured headings, field background.
+   Beginner = Green Field, Intermediate = Golden Harvest, Expert = Rich Soil. */
+html{font-size:17px}
+.mx-app{--head:var(--g800);font-size:1.02rem;line-height:1.55}
+.mx-app[data-level="beginner"]{--tint:243,248,241}
+.mx-app[data-level="intermediate"]{--tint:253,249,236;--head:#7a5410}
+.mx-app[data-level="expert"]{--tint:250,245,238;--head:#573a24}
+.mx-app,.mx-onboarding{background:linear-gradient(rgba(var(--tint,243,248,241),.80),rgba(var(--tint,243,248,241),.90)),url("/images/ui/farm-bg.svg") center bottom/cover fixed no-repeat}
+.mx-main h1,.mx-main h2,.mx-main h3,.mx-main h4,.mx-onboarding h1,.mx-onboarding h2{font-weight:800;color:var(--head,var(--g800))}
+.mx-main h1{font-size:clamp(1.6rem,4vw,2.2rem)}.mx-main h2{font-size:1.3rem}.mx-main h3{font-size:1.12rem}
+.lv-hero-b h1,.lv-cmd h1,.lv-cmd h2{color:#fff}
+.mx-main .mx-card,.mx-main .mp-card{background:rgba(255,255,255,.96)}
+.mx-top.in-app{background:linear-gradient(90deg,var(--g100),var(--g200));border-bottom:5px solid var(--g600);font-weight:700}
+.mx-top-brand b{font-weight:800;color:var(--g900)}
+.mx-side-nav button{font-size:1rem;font-weight:700;min-height:46px}.mx-side-label{font-weight:800}
+.mx-bottom button{font-size:.8rem;font-weight:700}
+.mx-btn,.mp-choice-list button{min-height:46px;font-weight:800}
+.cr-crop-modal .fx-cost{margin-top:12px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
